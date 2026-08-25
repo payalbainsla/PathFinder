@@ -58,13 +58,31 @@ function SignUp() {
     setErrors({});
     
     setUser({
-      name: formData.name,
-      email: formData.email,
-      phone: "",
-      profilePhoto: null,
-      isNewUser: true,
-      isLoggedIn: true,
-    });
+  name: formData.name,
+  email: formData.email,
+  phone: "",
+  profilePhoto: null,
+  isNewUser: true,
+  isLoggedIn: true,
+  selectedRoadmap: null,
+  progress: {
+    completedSteps: [],
+    currentStep: 1,
+    totalTimeSpent: 0,
+  },
+  skills: {
+    learned: [],
+    inProgress: [],
+    pending: []
+  },
+  quizStats: {
+    totalTests: 0,
+    passed: 0,
+    failed: 0,
+  },
+  points: 0,
+  badges: []
+});
 
     navigate("/dashboard");
   };  
